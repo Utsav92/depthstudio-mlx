@@ -39,6 +39,7 @@ Disk: ~12 GB for env + small models; datasets and large models more. The macOS O
 * Measurements are **AI estimates, not certified physical measurements**. Reconstructions are **visible-surface only**.
 
 ## Licences and what is not in this repository
+- The DepthStudio code in this repository is MIT licensed (see `LICENSE`). The MIT licence covers only this code, not the third-party models, datasets or footage below.
 - This repo contains only the DepthStudio code, tests, result tables and report. It does **not** include model weights, datasets, test videos, `vendor/` clones or generated outputs; `install.sh` and `scripts/download_*.py` fetch them.
 - **Depth Pro 2** (apple-aiml-research/ml-depth-pro-2) weights and code are released for **research use only** under Apple's licence. **UniDepth V2** is CC BY-NC. NYU Depth V2 and KITTI have their own terms. Check each before any other use.
 - Demo videos were made from third-party footage downloaded for local testing and are deliberately not published here.
