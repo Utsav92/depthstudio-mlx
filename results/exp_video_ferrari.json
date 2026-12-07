@@ -1,0 +1,70 @@
+{
+ "clip": "Red Ferrari LaFerrari Aperta in NYC UWS (YouTube 97MU33eWnUA), first 300 frames @640px",
+ "focal_first16_median": 424.3626403808594,
+ "focal_per_frame_range": [
+  422.182861328125,
+  425.9748840332031
+ ],
+ "methods": {
+  "independent_per_frame_focal": {
+   "flow_warped_log_change": 0.06611517033100527,
+   "raw_log_change": 0.06256390634432037,
+   "seconds_per_frame": 0.0805405613865393,
+   "median_depth_std_over_time": 0.20282392267874483,
+   "finite_fraction": 1.0,
+   "median_depth_m": [
+    2.038374423980713,
+    1.370798110961914,
+    3.18458890914917
+   ]
+  },
+  "independent_fixed_focal": {
+   "flow_warped_log_change": 0.033913656826252525,
+   "raw_log_change": 0.03130791987445093,
+   "seconds_per_frame": 0.04570054583348489,
+   "median_depth_std_over_time": 0.23885928231826098,
+   "finite_fraction": 1.0,
+   "median_depth_m": [
+    1.8531221151351929,
+    1.1622817516326904,
+    3.079613447189331
+   ]
+  },
+  "independent_fixed_focal+flow_ema": {
+   "flow_warped_log_change": 0.02090702296536802,
+   "raw_log_change": 0.019774750434173687,
+   "seconds_per_frame": 0.04570054583348489,
+   "median_depth_std_over_time": 0.24169181988153646,
+   "finite_fraction": 1.0,
+   "median_depth_m": [
+    1.8367050290107727,
+    1.1957097053527832,
+    3.0237221717834473
+   ]
+  },
+  "native_temporal_buffered": {
+   "flow_warped_log_change": 0.019163316816564985,
+   "raw_log_change": 0.016138220962018623,
+   "seconds_per_frame": 0.07564645680327278,
+   "median_depth_std_over_time": 0.22896800676211676,
+   "finite_fraction": 1.0,
+   "median_depth_m": [
+    2.03534996509552,
+    1.3761932849884033,
+    3.1651663780212402
+   ]
+  },
+  "native_temporal_unbuffered": {
+   "flow_warped_log_change": 0.01950067335141692,
+   "raw_log_change": 0.016229307182432217,
+   "seconds_per_frame": 0.05613407333323266,
+   "median_depth_std_over_time": 0.23434485411565004,
+   "finite_fraction": 1.0,
+   "median_depth_m": [
+    2.0495312213897705,
+    1.3182493448257446,
+    3.1863350868225098
+   ]
+  }
+ }
+}

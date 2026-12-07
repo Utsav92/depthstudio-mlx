@@ -1,0 +1,20 @@
+// Drives the real dashboard in the installed Chrome: upload -> depth -> hover -> reconstruct -> measure -> detect -> benchmark tab; saves screenshots to ../outputs/ui/
+import { chromium } from "playwright-core"; import fs from "fs";
+const URL = process.env.URL || "http://127.0.0.1:8000"; fs.mkdirSync("../outputs/ui", { recursive: true });
+const b = await chromium.launch({ executablePath: "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome", headless: true, args: ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"] });
+const p = await b.newPage({ viewport: { width: 1500, height: 1000 } }); const errs = []; p.on("pageerror", e => errs.push(String(e))); p.on("console", m => m.type() === "error" && errs.push(m.text()));
+await p.goto(URL); await p.screenshot({ path: "../outputs/ui/00_home.png" });
+await p.setInputFiles("input[type=file] >> nth=0", "../vendor/ml-depth-pro-2/assets/example.jpg");
+await p.getByText("Estimate depth").click(); await p.getByText("Valid depth").waitFor({ timeout: 180000 }); await p.waitForTimeout(1500);
+const box = await p.locator(".viewer").first().boundingBox(); await p.mouse.move(box.x + box.width * 0.5, box.y + box.height * 0.7); await p.waitForTimeout(300);
+const tip = await p.locator(".tip").first().textContent().catch(() => null); console.log("hover tooltip:", tip);
+await p.screenshot({ path: "../outputs/ui/01_image_depth.png" });
+await p.getByText("3D Reconstruction", { exact: true }).click(); await p.getByText("Reconstruct", { exact: true }).click(); await p.getByText("Points", { exact: true }).waitFor({ timeout: 60000 }); await p.waitForTimeout(2500); await p.screenshot({ path: "../outputs/ui/02_reconstruction.png" });
+await p.getByText("Spatial Measurement", { exact: true }).click(); const vb = await p.locator(".viewer >> visible=true").first().boundingBox();
+await p.mouse.click(vb.x + vb.width * 0.35, vb.y + vb.height * 0.75); await p.mouse.click(vb.x + vb.width * 0.75, vb.y + vb.height * 0.65); await p.getByText("Point-to-point 3D").waitFor({ timeout: 30000 }); await p.screenshot({ path: "../outputs/ui/03_measurement.png" });
+console.log("measurement:", (await p.locator(".stat", { hasText: "Point-to-point 3D" }).textContent()));
+await p.getByText("Object Distance", { exact: true }).click(); await p.getByText("Detect + measure").click(); await p.locator("table >> visible=true").first().waitFor({ timeout: 120000 }); await p.waitForTimeout(500); await p.screenshot({ path: "../outputs/ui/04_objects.png" });
+await p.getByText("Model Benchmark", { exact: true }).click(); await p.waitForTimeout(800); await p.screenshot({ path: "../outputs/ui/05_benchmark.png", fullPage: true });
+await p.getByText("System Performance", { exact: true }).click(); await p.waitForTimeout(3500); await p.screenshot({ path: "../outputs/ui/06_system.png" });
+await p.locator("button.sec", { hasText: /☀|☾/ }).click(); await p.getByText("Image Depth", { exact: true }).click(); await p.screenshot({ path: "../outputs/ui/07_light_theme.png" });
+console.log("console/page errors:", errs.length, errs.slice(0, 5)); await b.close();

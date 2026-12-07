@@ -1,0 +1,138 @@
+{
+ "video": {
+  "n_frames": 61,
+  "fps": 29.97658079625293,
+  "size": [
+   1440,
+   1920
+  ]
+ },
+ "s_384": {
+  "independent_per_frame_focal": {
+   "flow_warped_log_change": 0.0866027195006609,
+   "raw_log_change": 0.07153551013519367,
+   "seconds_per_frame": 0.061925935787034266,
+   "median_depth_std_over_time": 0.07562316587882395
+  },
+  "independent_fixed_focal": {
+   "flow_warped_log_change": 0.068091764797767,
+   "raw_log_change": 0.05358095901707808,
+   "seconds_per_frame": 0.025139092885675368,
+   "median_depth_std_over_time": 0.04700704279927636
+  },
+  "independent_fixed_focal+flow_ema": {
+   "flow_warped_log_change": 0.04291713945567608,
+   "raw_log_change": 0.03113343541820844,
+   "seconds_per_frame": 0.025139092885675368,
+   "median_depth_std_over_time": 0.041377404708933085
+  },
+  "native_temporal_buffered": {
+   "flow_warped_log_change": 0.04388271220959723,
+   "raw_log_change": 0.033282116521149874,
+   "seconds_per_frame": 0.040747872950722935,
+   "median_depth_std_over_time": 0.017990771701885077
+  },
+  "native_temporal_unbuffered": {
+   "flow_warped_log_change": 0.04348676336618761,
+   "raw_log_change": 0.0319671988952905,
+   "seconds_per_frame": 0.03198638388535893,
+   "median_depth_std_over_time": 0.028811013333618685
+  }
+ },
+ "s_640": {
+  "independent_per_frame_focal": {
+   "flow_warped_log_change": 0.06515258035312096,
+   "raw_log_change": 0.0540729481416444,
+   "seconds_per_frame": 0.08986643714673787,
+   "median_depth_std_over_time": 0.049560072246634904
+  },
+  "independent_fixed_focal": {
+   "flow_warped_log_change": 0.06478170668706298,
+   "raw_log_change": 0.05374032761901617,
+   "seconds_per_frame": 0.04633512363967593,
+   "median_depth_std_over_time": 0.047993029378895866
+  },
+  "independent_fixed_focal+flow_ema": {
+   "flow_warped_log_change": 0.03951257043518126,
+   "raw_log_change": 0.03130815252661705,
+   "seconds_per_frame": 0.04633512363967593,
+   "median_depth_std_over_time": 0.041034751330335704
+  },
+  "native_temporal_buffered": {
+   "flow_warped_log_change": 0.04047872270457446,
+   "raw_log_change": 0.03164608630662163,
+   "seconds_per_frame": 0.06763853347520574,
+   "median_depth_std_over_time": 0.02519274899662314
+  },
+  "native_temporal_unbuffered": {
+   "flow_warped_log_change": 0.04008821619985004,
+   "raw_log_change": 0.030865578058486182,
+   "seconds_per_frame": 0.062641452197329,
+   "median_depth_std_over_time": 0.050049300010076236
+  }
+ },
+ "b_384": {
+  "independent_per_frame_focal": {
+   "flow_warped_log_change": 0.07620987969761094,
+   "raw_log_change": 0.06399813316141566,
+   "seconds_per_frame": 0.06478399454165616,
+   "median_depth_std_over_time": 0.05438471154716303
+  },
+  "independent_fixed_focal": {
+   "flow_warped_log_change": 0.06191864209249616,
+   "raw_log_change": 0.05019247826809684,
+   "seconds_per_frame": 0.04533822062238287,
+   "median_depth_std_over_time": 0.03325327965813663
+  },
+  "independent_fixed_focal+flow_ema": {
+   "flow_warped_log_change": 0.04043455122349163,
+   "raw_log_change": 0.031255186535418034,
+   "seconds_per_frame": 0.04533822062238287,
+   "median_depth_std_over_time": 0.024939294040731856
+  },
+  "native_temporal_buffered": {
+   "flow_warped_log_change": 0.0389168706877778,
+   "raw_log_change": 0.026566980918869377,
+   "seconds_per_frame": 0.04644407650845156,
+   "median_depth_std_over_time": 0.028114990226061
+  },
+  "native_temporal_unbuffered": {
+   "flow_warped_log_change": 0.03828802020289004,
+   "raw_log_change": 0.0260608431417495,
+   "seconds_per_frame": 0.05312820491819933,
+   "median_depth_std_over_time": 0.031826815270616024
+  }
+ },
+ "b_640": {
+  "independent_per_frame_focal": {
+   "flow_warped_log_change": 0.05571871865540743,
+   "raw_log_change": 0.045918846627076466,
+   "seconds_per_frame": 0.12896537021294877,
+   "median_depth_std_over_time": 0.03128386682140172
+  },
+  "independent_fixed_focal": {
+   "flow_warped_log_change": 0.055071112047880885,
+   "raw_log_change": 0.04536309856921435,
+   "seconds_per_frame": 0.09117374590170554,
+   "median_depth_std_over_time": 0.029104845438939844
+  },
+  "independent_fixed_focal+flow_ema": {
+   "flow_warped_log_change": 0.03609442408196628,
+   "raw_log_change": 0.028995552798733115,
+   "seconds_per_frame": 0.09117374590170554,
+   "median_depth_std_over_time": 0.02272992984360895
+  },
+  "native_temporal_buffered": {
+   "flow_warped_log_change": 0.0349493739195168,
+   "raw_log_change": 0.02519390337790052,
+   "seconds_per_frame": 0.12906143716421956,
+   "median_depth_std_over_time": 0.01826968865256952
+  },
+  "native_temporal_unbuffered": {
+   "flow_warped_log_change": 0.0352870039952298,
+   "raw_log_change": 0.025874173982689777,
+   "seconds_per_frame": 0.11380228004895425,
+   "median_depth_std_over_time": 0.025466751084079448
+  }
+ }
+}

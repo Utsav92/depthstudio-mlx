@@ -1,0 +1,16 @@
+.venv/
+node_modules/
+frontend/dist/
+*.egg-info/
+__pycache__/
+.DS_Store
+# large / third-party / downloaded material: not redistributed
+data/
+models/
+outputs/
+vendor/
+results/log_*.txt
+results/exp2/*.npz
+*.npz
+*.mlpackage
+results/*.flag

@@ -1,0 +1,62 @@
+[
+ {
+  "model": "depthpro2-s",
+  "input_side": 256,
+  "camera_fps": 30,
+  "frames_sent": 296,
+  "frames_returned": 285,
+  "server_dropped": 11,
+  "delivered_fps": 24.63758007922953,
+  "inference_ms_median": 20.307541475631297,
+  "total_ms_median": 25.642103952122852,
+  "depth_jpeg_kb": 12.170919298245613
+ },
+ {
+  "model": "depthpro2-s",
+  "input_side": 384,
+  "camera_fps": 30,
+  "frames_sent": 296,
+  "frames_returned": 293,
+  "server_dropped": 3,
+  "delivered_fps": 24.71077045925111,
+  "inference_ms_median": 20.71691647870466,
+  "total_ms_median": 24.798936996376142,
+  "depth_jpeg_kb": 12.445320819112629
+ },
+ {
+  "model": "depthpro2-s",
+  "input_side": 640,
+  "camera_fps": 30,
+  "frames_sent": 297,
+  "frames_returned": 293,
+  "server_dropped": 4,
+  "delivered_fps": 24.772878318498027,
+  "inference_ms_median": 23.61112501239404,
+  "total_ms_median": 26.944854529574513,
+  "depth_jpeg_kb": 14.635962457337884
+ },
+ {
+  "model": "depthpro2-b",
+  "input_side": 384,
+  "camera_fps": 30,
+  "frames_sent": 293,
+  "frames_returned": 274,
+  "server_dropped": 19,
+  "delivered_fps": 24.51431256264753,
+  "inference_ms_median": 24.055749992839992,
+  "total_ms_median": 28.25924998614937,
+  "depth_jpeg_kb": 13.492036496350366
+ },
+ {
+  "model": "depthpro2-s",
+  "input_side": 384,
+  "camera_fps": 5,
+  "frames_sent": 58,
+  "frames_returned": 57,
+  "server_dropped": 1,
+  "delivered_fps": 4.81569554875176,
+  "inference_ms_median": 27.35427103471011,
+  "total_ms_median": 31.245937978383154,
+  "depth_jpeg_kb": 12.417912280701755
+ }
+]

@@ -1,0 +1,20 @@
+[build-system]
+requires=["setuptools"]
+build-backend="setuptools.build_meta"
+
+[project]
+name = "depthstudio"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+ "depth_pro_2", "mlx", "numpy", "scipy", "pillow", "pillow-heif", "opencv-python-headless",
+ "fastapi", "uvicorn[standard]", "python-multipart", "websockets", "psutil", "open3d", "trimesh",
+ "pytest", "httpx", "datasets", "h5py", "imageio", "imageio-ffmpeg", "OpenEXR", "coremltools==9.0",
+]
+[tool.uv.sources]
+depth_pro_2 = { path = "vendor/ml-depth-pro-2", editable = true }
+[tool.setuptools.packages.find]
+include = ["depthstudio*"]
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
